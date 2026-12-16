@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CalmLedger</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_badge">OFFLINE-FIRST LEDGER</string>
+    <string name="welcome_title">Quiet clarity for every rupee.</string>
+    <string name="welcome_subtitle">Track recurring bills, shared debts, daily spending, and savings privately on your device in Sri Lankan Rupees.</string>
+    <string name="welcome_continue_local">Continue without Account</string>
+    <string name="welcome_google_signin">Sign in with Google</string>
+    <string name="welcome_local_reassurance">All records stay securely on your device. Cloud sync can be connected anytime in Settings.</string>
+    <string name="welcome_google_unavailable_title">Google Sign-In arrives in Cloud Sync</string>
+    <string name="welcome_google_unavailable_body">Cloud backup and Google Sign-In will be activated in a future update once Firebase configuration is linked. Choose Local Mode to start using CalmLedger right away without an account.</string>
+    <string name="action_got_it">Got it</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_bills">Bills</string>
+    <string name="nav_debts">Debts</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_greeting">CalmLedger</string>
+    <string name="home_mode_local_badge">Local Mode</string>
+    <string name="home_remaining_obligations_label">Total Remaining Obligations</string>
+    <string name="home_total_monthly_bills">Total Monthly Bills</string>
+    <string name="home_remaining_bills">Remaining Bills</string>
+    <string name="home_remaining_debt">Remaining Debt</string>
+    <string name="home_paid_this_month">Paid This Month</string>
+    <string name="home_bills_due_today">Bills Due Today</string>
+    <string name="home_overdue_payments">Overdue Payments</string>
+    <string name="home_overall_progress">Overall Financial Progress</string>
+    <string name="home_daily_target_label">Daily Saving Target</string>
+    <string name="home_daily_target_format">Save ~%1$s / day</string>
+    <string name="home_status_due_today">Due Today</string>
+    <string name="home_status_overdue">Overdue – Action Required</string>
+    <string name="home_status_on_track">On Track</string>
+    <string name="home_section_upcoming_bills">Upcoming Bills</string>
+    <string name="home_section_upcoming_debts">Upcoming Debt Payments</string>
+    <string name="home_section_recent_payments">Recent Payments</string>
+    <string name="home_section_monthly_overview">Monthly Financial Overview</string>
+    <string name="home_empty_upcoming_bills_title">No upcoming bills</string>
+    <string name="home_empty_upcoming_bills_body">Recurring and scheduled bills due soon will appear here with due-today and overdue status.</string>
+    <string name="home_empty_upcoming_debts_title">No upcoming debt payments</string>
+    <string name="home_empty_upcoming_debts_body">Active debts and upcoming repayment milestones will appear here once added.</string>
+    <string name="home_empty_recent_payments_title">No payments recorded yet</string>
+    <string name="home_empty_recent_payments_body">Recent bill settlements and debt repayments logged this month will appear here.</string>
+    <string name="home_summary_income">Income</string>
+    <string name="home_summary_expenses">Expenses</string>
+    <string name="home_summary_savings">Savings</string>
+    <string name="home_summary_net_cashflow">Net Cashflow</string>
+    <string name="home_summary_bills_due">Pending Bills</string>
+    <string name="home_summary_active_debts">Active Debts</string>
+    <string name="home_empty_title">Your ledger is clean and ready</string>
+    <string name="home_empty_body">No financial entries have been recorded yet. CalmLedger stores every bill, debt, income, and expense locally in LKR without fake sample numbers.</string>
+
+    <!-- Bills -->
+    <string name="bills_title">Monthly Bills</string>
+    <string name="bills_add_cta">Add Bill</string>
+    <string name="bills_edit_title">Edit Bill</string>
+    <string name="bills_new_title">New Monthly Bill</string>
+    <string name="bills_search_placeholder">Search bills, categories, or contacts</string>
+    <string name="bills_empty_title">No bills scheduled yet</string>
+    <string name="bills_empty_body">Add recurring or one-time bills to track due dates, daily saving targets, and monthly cycles privately in LKR.</string>
+    <string name="bills_filtered_empty_title">No matching bills</string>
+    <string name="bills_filtered_empty_body">Try clearing your search or switching the active filter to view other bills.</string>
+    <string name="bills_total_paid">Paid This Cycle</string>
+
+    <!-- Debts -->
+    <string name="debts_title">Loans &amp; Debts</string>
+    <string name="debts_add_cta">Add Debt</string>
+    <string name="debts_edit_title">Edit Loan / Debt</string>
+    <string name="debts_new_title">New Loan or Debt</string>
+    <string name="debts_search_placeholder">Search lenders, debt types, or notes</string>
+    <string name="debts_empty_title">No active debts tracked</string>
+    <string name="debts_empty_body">Track personal loans, money borrowed from people, and business obligations with accurate LKR balances and daily targets.</string>
+    <string name="debts_filtered_empty_title">No matching loans or debts</string>
+    <string name="debts_filtered_empty_body">Try adjusting your search query, debt type, or status filter.</string>
+    <string name="debts_total_remaining">Remaining Debt</string>
+    <string name="debts_total_paid">Total Repaid</string>
+
+    <!-- Shared Obligation Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_record_payment">Record Payment</string>
+    <string name="delete_bill_title">Delete Bill?</string>
+    <string name="delete_bill_body">This removes \"%1$s\" from active bills while preserving any recorded payment history in your ledger.</string>
+    <string name="delete_debt_title">Remove or Archive Debt?</string>
+    <string name="delete_debt_body">Choose whether to archive \"%1$s\" for reference or delete it from active tracking. Payment history stays preserved in your ledger.</string>
+
+    <!-- Insights -->
+    <string name="insights_title">Cashflow &amp; Ledger Insights</string>
+    <string name="insights_empty_title">Insights build as you record</string>
+    <string name="insights_empty_body">Monthly LKR breakdowns across categories, bills, and savings will appear here once transaction logging is enabled.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ledger Settings</string>
+    <string name="settings_section_appearance">Appearance &amp; Theme</string>
+    <string name="settings_theme_subtitle">Choose a calm palette for your ledger</string>
+    <string name="theme_system_default">System Default</string>
+    <string name="theme_system_default_desc">Follows device light or dark mode</string>
+    <string name="theme_mint_ivory">Mint Ivory</string>
+    <string name="theme_mint_ivory_desc">Premium light emerald &amp; crisp ivory</string>
+    <string name="theme_slate_midnight">Slate Midnight</string>
+    <string name="theme_slate_midnight_desc">Calm dark slate &amp; soft seafoam</string>
+    <string name="theme_ocean_mist">Ocean Mist</string>
+    <string name="theme_ocean_mist_desc">Soft coastal teal &amp; airy mist</string>
+    <string name="settings_section_account">Account &amp; Sync Mode</string>
+    <string name="settings_mode_label">Current Mode</string>
+    <string name="settings_mode_local">Local Mode (On-device only)</string>
+    <string name="settings_mode_cloud_pending">Google Account (Not linked)</string>
+    <string name="settings_switch_to_welcome">Switch or Review Account Mode</string>
+    <string name="settings_google_connect">Connect Google Account</string>
+    <string name="settings_section_currency_date">Currency &amp; Timezone</string>
+    <string name="settings_currency_label">Default Currency</string>
+    <string name="settings_currency_value">Sri Lankan Rupee (LKR • Rs.)</string>
+    <string name="settings_timezone_label">Date &amp; Timezone</string>
+    <string name="settings_timezone_value">Asia/Colombo (UTC+05:30)</string>
+    <string name="settings_section_storage">Local Database &amp; Privacy</string>
+    <string name="settings_storage_status">Room SQLite v3 • Offline-First Ready</string>
+    <string name="settings_categories_seeded">Default Categories</string>
+    <string name="settings_notifications_scheduled">Notification Records</string>
+    <string name="settings_privacy_note">Sync status metadata is prepared on every record so cloud sync can be layered later without replacing your local database.</string>
+
+    <!-- Phase 04: Payments, Quick Pay, Celebration, Daily Savings & Receipts -->
+    <string name="action_pay">Pay</string>
+    <string name="action_notify">Notify</string>
+    <string name="action_ok">OK</string>
+    <string name="payment_sheet_title">Record Payment</string>
+    <string name="payment_edit_sheet_title">Edit Transaction</string>
+    <string name="payment_history_label">Payment History</string>
+    <string name="payment_history_empty">No payments recorded yet.</string>
+    <string name="delete_payment_title">Delete Payment?</string>
+    <string name="delete_payment_body">Deleting this payment of %1$s will immediately recalculate the remaining balance and progress.</string>
+    <string name="celebration_ok_cta">OK</string>
+    <string name="receipt_sheet_title">Payment Receipt &amp; Notify</string>
+    <string name="receipt_send_whatsapp">WhatsApp</string>
+    <string name="receipt_send_sms">SMS</string>
+    <string name="receipt_send_more">Share</string>
+    <string name="transactions_title">Transaction History</string>
+    <string name="transactions_search_placeholder">Search bills, lenders, methods, or notes</string>
+    <string name="transactions_empty_title">No transactions yet</string>
+    <string name="transactions_empty_body">Payments recorded for monthly bills and loans will appear here with search, editing, and receipt sharing.</string>
+    <string name="daily_savings_title">Daily Saving Planner</string>
+    <string name="daily_savings_log_cta">Log Saving</string>
+    <string name="daily_savings_empty_title">No daily savings logged yet</string>
+    <string name="daily_savings_empty_body">Track your daily saving progress and build a streak without affecting any bill or debt balances.</string>
+    <string name="daily_savings_isolation_note">Saved daily entries are tracked separately for your saving plan and never reduce bill or debt balances.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_welcome_illustration">Serene illustration of balanced stones, ledger journal, and botanical leaves</string>
+    <string name="cd_brand_mark">CalmLedger logo</string>
+</resources>

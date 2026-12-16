@@ -1,0 +1,6 @@
+{
+  "name": "CalmLedger",
+  "description": "Offline-first personal bills, debts, expenses, and savings ledger tailored for Sri Lankan Rupees (LKR).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
